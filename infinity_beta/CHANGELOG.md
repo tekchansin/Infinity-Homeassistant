@@ -1,16 +1,17 @@
 # Changelog
 
-## 14.0-beta33
-Play one song on several devices at once: output groups of Infinity Link devices and AirPlay speakers, in step.
+## 14.0-beta34
+A DAP's library comes back on its own, Linear phase for EQ and PEQ, and long playlist lists on the phone.
 
-**Highlights**
-- Output groups (the output button › New group): Infinity Link devices and AirPlay speakers play together, in step — pause, seek and skip move all of them at once. Each keeps its own volume, the group volume moves them together, and a delay per device lines up one that plays late. A group needs one Infinity Link device; with AirPlay in it, music starts about 2 seconds after you press Play. In step on phones and tablets with Infinity Core for Mobile 14.0-beta18 (Android) or 14.0.1 (iPhone, iPad); DAPs and Link boxes with their next update.
-- Precision Upsampling › Test this computer: measures what this machine runs and marks Recommended, High and Maximum.
+**Fixes**
+- Infinity Link DAPs: a DAP's songs could vanish from the library for good (most often after the computer cleaned its caches) until something changed on the DAP — a Wi-Fi Transfer brought them back. They now come back by themselves as soon as the DAP connects.
+- Phone page: thousands of playlist files no longer freeze the phone, and your TIDAL playlists are no longer buried under them.
+- Precision Upsampling › Test this computer: with Minimum phase Sharp, every level came out the same. Fixed.
 
 **Improvements**
-- Precision Upsampling: Headroom Auto (the new default) — −3 dB, more only where a track's peaks would pass full scale.
-- Precision Upsampling: DSD out about twice as fast on Intel and AMD computers.
-- Precision Upsampling says why it does not run on an output, not "Waiting".
-- Infinity Link boxes: Settings › Audio & Devices › Link Devices — updates (also by themselves at night), restart, rename, Link Anywhere. A box with no DAC plugged in says so.
-- Phone page: the output button at the top of every page.
-- Settings › Overview shows each device a group plays on.
+- EQ and PEQ: Phase — Minimum or Linear. Linear keeps the timing of every frequency as it was. The PEQ editor shows the level it plays at (to avoid clipping).
+- Phone page: playlists by kind (All / In Infinity Core / Playlist files / TIDAL / Qobuz) and a search field; Add to playlist offers your TIDAL and Qobuz playlists for their tracks.
+- Settings › Mobile & Web app: the phone app and remote access in one place, with clearer QR codes.
+- Now Playing: the covers beside the current one are previous / next buttons.
+- Link Devices: computers running Infinity Link for Linux get their updates here too.
+- When the Infinity Core you use stops answering, "Use this Mac instead" switches at once.
