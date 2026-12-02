@@ -1,11 +1,9 @@
 # Changelog
 
-## 14.0-beta38
-The phone page for remote access brought up to date.
+## 14.0-beta39
+Lyrics translations stay in the language you chose, network players show the album cover, and the app finds a Core that moved.
 
 **Fixes**
-- Remote access in a browser (player.anantarultimate.com) still showed an old phone page: on an iPhone, Now Playing's cover ran over the top bar and the page moved a little every second. It now gets the current page, and every new version updates it.
-- Now Playing shows the cover of a track played from the Network page (a media server's track that is not in your library).
-
-**Improvements**
-- Settings › What's new: the notes are easier to read, and the components list is one line at the foot.
+- Now Playing › Lyrics › Translate: a line could come back in another language (a Korean translation with one line in Chinese). Such a line is now asked for again, and a song already translated that way is translated again the next time you open it.
+- UPnP / DLNA network players (Eversolo and others) now show the album cover of what is playing.
+- The app on a Mac or PC that uses an Infinity Core on another computer (Infinity CoreOS, a NAS): when that computer got a new address from your router, Settings › Infinity Core still tried the old one. It now goes where it finds it on your network.
