@@ -1,9 +1,11 @@
 # Changelog
 
-## 14.0-beta42
-A few playback fixes.
+## 14.0-beta43
+Albums kept as one file with a .cue sheet are tracks now, and they play on network players.
+
+**New**
+- An album kept as one file plus its .cue sheet (FLAC, WAV and others) shows as its tracks, named from the sheet, in any language, older Cyrillic, Thai, Chinese and Japanese sheets included. They play gapless. Sync to DAP sends the file with its sheet.
 
 **Fixes**
-- A DAC unplugged while it played: Infinity Core pauses once and says so. Before, it paused and started again every 2 seconds until you pressed Play.
-- Changing the DSP or Precision Upsampling near the end of the last song in the queue takes effect at once. Before, it waited for the next song.
-- Home: the tiles on the "Infinity Core is ready" card are no longer squeezed.
+- Network players (UPnP / DLNA, Google Cast) play the tracks of a CUE album, and those of a DAP's CUE or SACD ISO album. Before, they were skipped with "it plays only on its DAP".
+- Linux: a shared device whose network port another program already used never started. It moves to a free port by itself, and Link Anywhere still reaches it.
