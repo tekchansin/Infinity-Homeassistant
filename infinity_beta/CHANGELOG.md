@@ -1,17 +1,13 @@
 # Changelog
 
-## 14.0-beta45
-Crash and stall fixes from your log reports, and a Quality check that reads DSD right.
+## 14.0-beta46
+Music you move keeps its history, every Library tab keeps its place, and a computer going to sleep no longer stops the music in other rooms.
+
+**New**
+- Files you move in Finder, Explorer or on a NAS keep their plays, ♡, playlist places, DR and Quality check — and a moved album is not shown as "Recently added".
+- Library keeps your place: Folders opens the folder you left, every tab comes back where you scrolled, and its search box keeps what you typed. On the phone, each tab opens the page you left it on, and Albums, Artists, Tracks and Genres each keep their own scroll.
 
 **Fixes**
-- Quality check reads DSD files right. Before, every DSD file said "Hi-Res, music up to 140 kHz": the noise every DSD file carries above 20 kHz was read as music. Now it shows how high the music really goes, shades DSD's own noise, and says when a DSD was most likely made from a CD. The dot in your library follows — DSD files are checked again by Background work.
-- A DSF file whose tags were cut short at its end is in your library again, with its title, artist and album.
-- Pressing Stop while paused on a network player, or with no output, no longer closes Infinity Core.
-- Older processors (without SSE4.2): Infinity Core no longer closes at start when a DSP stage is on. The DSP stays off there; DSD still plays.
-- A music folder that shows nothing for a moment (a disk not mounted yet, a share not up) no longer empties your library.
-- Names saved as "??" by a ripper show the file's and folder's names instead.
-- Infinity Link: a DAP stuck between 0:00 and 0:01 starts playing by itself — no more Stop and Play.
-- Network players (UPnP / DLNA): a song no longer starts at its end. A player that never fetches the file says so.
-- Fewer false "dropout" messages when a song ends or the rate changes.
-- Radio: a station that keeps hanging up is given up after 20 tries.
-- Crash reports say which system they came from and carry what is needed to find the cause.
+- A Mac or Windows computer that uses Infinity Core on another computer (a home server, NAS, Home Assistant or Umbrel) no longer pauses the music in other rooms when it goes to sleep. Only what plays on that computer's own speakers pauses.
+- Infinity Core on a laptop that goes to sleep pauses what plays on the laptop, on network speakers and on shared devices, so nothing starts again by itself when it wakes. A DAP still follows "When Infinity Core quits".
+- "Delete permanently" in place of "Delete for good".
