@@ -1,11 +1,7 @@
 # Changelog
 
-## 14.0-beta43
-Albums kept as one file with a .cue sheet are tracks now, and they play on network players.
-
-**New**
-- An album kept as one file plus its .cue sheet (FLAC, WAV and others) shows as its tracks, named from the sheet, in any language, older Cyrillic, Thai, Chinese and Japanese sheets included. They play gapless. Sync to DAP sends the file with its sheet.
+## 14.0-beta44
+Names in older Chinese, Japanese and Russian files read right.
 
 **Fixes**
-- Network players (UPnP / DLNA, Google Cast) play the tracks of a CUE album, and those of a DAP's CUE or SACD ISO album. Before, they were skipped with "it plays only on its DAP".
-- Linux: a shared device whose network port another program already used never started. It moves to a free port by itself, and Link Anywhere still reaches it.
+- Song, artist and album names saved in an older Chinese, Japanese, Korean, Thai or Cyrillic encoding (common in MP3 and WAV files) show as written. Before, they showed as letters like "Ê®´ó»ª", or as nothing at all in a WAV. Songs already in your library are read again by themselves the first time Infinity Core starts.
