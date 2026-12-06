@@ -1,13 +1,10 @@
 # Changelog
 
-## 14.0-beta46
-Music you move keeps its history, every Library tab keeps its place, and a computer going to sleep no longer stops the music in other rooms.
-
-**New**
-- Files you move in Finder, Explorer or on a NAS keep their plays, ♡, playlist places, DR and Quality check — and a moved album is not shown as "Recently added".
-- Library keeps your place: Folders opens the folder you left, every tab comes back where you scrolled, and its search box keeps what you typed. On the phone, each tab opens the page you left it on, and Albums, Artists, Tracks and Genres each keep their own scroll.
+## 14.0-beta47
+Network players built on MPD can seek, a song a player gave up on starts by itself, and Infinity Link keeps the song's own quality after a short dropout.
 
 **Fixes**
-- A Mac or Windows computer that uses Infinity Core on another computer (a home server, NAS, Home Assistant or Umbrel) no longer pauses the music in other rooms when it goes to sleep. Only what plays on that computer's own speakers pauses.
-- Infinity Core on a laptop that goes to sleep pauses what plays on the laptop, on network speakers and on shared devices, so nothing starts again by itself when it wakes. A DAP still follows "When Infinity Core quits".
-- "Delete permanently" in place of "Delete for good".
+- Network players that run MPD (iFi ZEN Stream, Volumio, moOde and others) can seek: dragging the bar jumped to the next song.
+- A network player that gives up on a song's first try gets it again by itself — no second press — and the message no longer blames a firewall when the player did ask for the file.
+- A DAP or shared device that loses its sound for a moment (a USB DAC unplugged and back, the DAP's player restarting) plays on at the song's own sample rate — the rest of the session no longer switches to another rate.
+- Now Playing › About the Artist uses the room it has on a big screen — the text no longer runs one or two words a line.
