@@ -1,10 +1,14 @@
 # Changelog
 
-## 14.0-beta47
-Network players built on MPD can seek, a song a player gave up on starts by itself, and Infinity Link keeps the song's own quality after a short dropout.
+## 14.0-beta48
+Home is new each time of day, New for you has Explore, and a single song plays straight from its cover.
+
+**New**
+- Home changes with the greeting — morning, afternoon and evening. Today's pick steps through four albums by four artists, Artist of the day through four artists, and the mixes and Artists for you reshuffle. Before, the same picks stayed for days.
+- New for you › Explore: an album from each of 12 artists like the ones you play that you don't have yet — new ones each time of day.
+- An album with one song shows as a song: "Song" and Play on its cover, and a tap plays it. ⋯ › Go to album still opens its page.
+- Added by you: three or more single songs in one folder show as one card — it opens the folder, and Play plays them in order.
 
 **Fixes**
-- Network players that run MPD (iFi ZEN Stream, Volumio, moOde and others) can seek: dragging the bar jumped to the next song.
-- A network player that gives up on a song's first try gets it again by itself — no second press — and the message no longer blames a firewall when the player did ask for the file.
-- A DAP or shared device that loses its sound for a moment (a USB DAC unplugged and back, the DAP's player restarting) plays on at the song's own sample rate — the rest of the session no longer switches to another rate.
-- Now Playing › About the Artist uses the room it has on a big screen — the text no longer runs one or two words a line.
+- Added by you no longer fills up with albums that came in because you ♡'d one of their songs on Qobuz or TIDAL.
+- Today's pick takes full albums before a song on its own.
