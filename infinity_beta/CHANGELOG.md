@@ -1,14 +1,12 @@
 # Changelog
 
-## 14.0-beta49
-Artists show your own pictures, Infinity Core asks before it lowers the rate for a network player, and Settings stays tidy on a wide screen.
+## 14.0-beta50
+Shuffle starts where it should, several playlists play together, and Genres can show your tags exactly as you wrote them.
 
 **New**
-- Your own artist pictures: an artist.jpg (or a picture named after the artist) in the artist's folder becomes that artist's picture, ahead of any picture from the internet. A folder named after the artist, or Artists/<name>.jpg, works too.
-- A network player that does not start a track no longer gets a lower sample rate without asking. Infinity Core asks first: Lower sample rate or Not now. The signal path shows any saved limit, with Remove limit.
-- On a wide screen, Settings, Infinity DSP and Sync stay one block in the middle instead of stretching across it.
+- Play several playlists at once: on Playlists, press and hold a playlist to tick it, tick more, then Shuffle or Play. It works on the phone too. A song that is in more than one of them plays once.
+- Genres › Genres from › Your tags, as written: every genre tag you wrote is a genre of its own, with nothing added and nothing grouped. Home's genres follow the same choice.
 
 **Fixes**
-- Settings › Link Anywhere no longer shows an empty window when two phones have the same name.
-- An app that uses Infinity Core on another computer now says which one to update, and About names that computer. If a new version does not start there, About says so at once instead of waiting on "Restarting".
-- A software network player (upmpdcli, shown as "JF Light Industries UpMPD") no longer takes part in the shared player list: one owner's setup no longer sets limits for another's.
+- Shuffle always began with the first track; it now begins with a random one.
+- Dubstep and Post-Dubstep showed under Reggae; they are under Electronic now.
