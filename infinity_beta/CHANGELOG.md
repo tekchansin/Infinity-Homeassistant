@@ -1,9 +1,15 @@
 # Changelog
 
-## 14.0-beta54
-Covers reach every network player, albums by several artists show once, and the DSD rate reads right.
+## 14.0-beta55
+UPnP players that jump ahead stay on the song, and Infinity CoreOS gets Remote login and a one-step install.
+
+**New**
+- Infinity CoreOS: System › Power & Maintenance › Remote login (ssh). Switch it on, set a password (at least 8 characters) and log in to the box as root from your computer. Switched off, the password is erased. Needs Infinity CoreOS 14.0-beta55 (System › Updates).
+
+**Improvements**
+- Infinity CoreOS: installing to the computer's own disk shows one progress bar for the whole job. Take the USB stick out at the end and the box restarts from its own disk by itself.
+- Infinity CoreOS: "Start over" is now Reset, and says what it erases on this box (your music disks are not touched).
+- Infinity CoreOS 14.0-beta55: steadier timing for the music and a USB DAC on AMD processors.
 
 **Fixes**
-- A Qobuz, TIDAL or Radio Paradise cover, a radio station's logo or a network library's artwork now shows on every UPnP / DLNA player: Infinity Core serves it itself, for players that could not load it before (Volumio Motivo and others).
-- An album whose album artist holds several names shows as one album, whether it comes from this computer or from your DAP (it showed twice: "Burial, Four Tet" and "Burial;Four Tet").
-- Device settings showed "DSD557" for a DAP that plays DSD512 (48 kHz family); it shows DSD512.
+- A UPnP / DLNA player that names the next song too early (Shanling Q2 and others) no longer skips songs or loops one: Infinity Core stays on the song until it ends.
