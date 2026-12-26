@@ -1,6 +1,6 @@
 # Infinity Core for Home Assistant — made by InfinityDesktop tools/ha-repo.sh; the image: ghcr.io/tekchansin/infinity-core
 name: Infinity Core
-version: "14.1"
+version: "14.2"
 image: ghcr.io/tekchansin/infinity-core
 slug: infinity
 description: Your music library, Qobuz and TIDAL — played on your Infinity DAP, AirPlay, Google Cast or UPnP speakers, or a USB DAC on the box.
