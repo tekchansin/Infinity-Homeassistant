@@ -1,6 +1,6 @@
 # Infinity Core for Home Assistant — made by InfinityDesktop tools/ha-repo.sh; the image: ghcr.io/tekchansin/infinity-core
 name: Infinity Core (beta)
-version: "15.0-beta1"
+version: "15.0-beta2"
 image: ghcr.io/tekchansin/infinity-core
 stage: experimental
 slug: infinity_beta
